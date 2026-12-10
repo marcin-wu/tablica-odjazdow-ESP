@@ -1,0 +1,25 @@
+# Konfiguracja uzytkownika (Twoje slupki) - nie publikuj / your own stops - do not publish
+Tablica/config.h
+
+# Logi i kopie z panelu (moga zawierac nazwe sieci Wi-Fi, dane o okolicy) / logs and backups
+logi/
+kopia/
+*.bin
+*.log
+
+# Sekrety / secrets
+apiKey.txt
+*.key
+.env
+
+# Wyniki wlasnych testow / your own test output
+odpowiedzi_*/
+test_dokladnosci/
+
+# Build / edytor / OS
+build/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+*.tmp
